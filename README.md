@@ -17,7 +17,7 @@
 </ul>
 
 <center>
-  <img src="https://github-profile-trophy.vercel.app?username=gunyu1019&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" />
+  <img src="https://github-trophy-jagratadeb.vercel.app/?username=gunyu1019&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" />
 </center>
 <div style="display: flex;">
   <img style="max-width: 33%" src="https://www.git-ranker.com/api/v1/badges/MDQ6VXNlcjE2NzY3ODkw" height="120" />
